@@ -367,7 +367,7 @@ td video {
     float: right;
     width: fit-content;
 	margin: 1px;
-	max-height: calc(200vh - 400px);
+	max-height: calc(100vh - 200px);
     box-sizing: unset;
 }
 
