@@ -12,7 +12,7 @@ def about():
 
 @app.route("/")
 def shortcuts():
-    return render_template("shortcut.html")
+    return render_template("maps/portland_downtown_shortcuts/index.html")
 
 if __name__ == "__main__":
     app.run(debug=True)
