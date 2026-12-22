@@ -32,7 +32,28 @@
         .ol-control {
             background-color: rgba(255,255,255,.4) !important;
             padding: 2px !important;
-        } 
+        }
+        #locate-btn {
+            position: absolute;
+            bottom: 24px;
+            right: 16px;
+            z-index: 1000;
+            padding: 8px 14px;
+            background-color: #179282;
+            color: #333333;
+            border: 1px solid rgba(0, 0, 0, 0.25);
+            border-radius: 6px;
+            font-family: sans-serif;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+        }
+
+        #locate-btn:hover {
+            background-color: #946715;
+        }
+
         </style>
 
         <link rel="stylesheet" href="./custom_code/custom.css">
@@ -53,6 +74,8 @@
                 <div id="popup-content"></div>
             </div>
         </div>
+        <button id="locate-btn" title="Show my location">You Are Here</button>
+
         <script src="resources/qgis2web_expressions.js"></script>
         <script src="./resources/functions.js"></script>
         <script src="./resources/ol.js"></script>
@@ -65,5 +88,6 @@
         <script src="./resources/Autolinker.min.js"></script>
         <script src="./resources/qgis2web.js"></script>        
         <script src="./custom_code/custom.js"></script>
+        <script src="./custom_code/openlayers-locator.js"></script>
     </body>
 </html>
