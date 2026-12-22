@@ -10,7 +10,7 @@ def home():
 def about():
     return render_template("about.html")
 
-@app.route("/")
+@app.route("/shortcuts")
 def shortcuts():
     return render_template("maps/portland_downtown_shortcuts/index.html")
 
