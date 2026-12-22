@@ -6,11 +6,11 @@ app = Flask(__name__)
 def home():
     return render_template("index.html")
 
-@app.route("/about")
+@app.route("/about/")
 def about():
     return render_template("about.html")
 
-@app.route("/shortcuts")
+@app.route("/shortcuts/")
 def shortcuts():
     return render_template("maps/portland_downtown_shortcuts/index.html")
 
