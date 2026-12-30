@@ -14,5 +14,9 @@ def about():
 def shortcuts():
     return render_template("shortcuts.html")
 
+@app.route("/bike-atlas/bikeparking/")
+def bikeparking():
+    return render_template("bikeparking.html")
+
 if __name__ == "__main__":
     app.run(debug=True)
