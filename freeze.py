@@ -14,3 +14,6 @@ if __name__ == "__main__":
     freezer.freeze()
     with open(os.path.join(app.config['FREEZER_DESTINATION'], 'CNAME'), 'w') as f:
         f.write('mikemaps.com')
+
+# Create empty .nojekyll file so GitHub Pages skips the Jekyll build
+open(os.path.join(app.config['FREEZER_DESTINATION'], '.nojekyll'), 'w').close()
